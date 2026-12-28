@@ -1,0 +1,6 @@
+{
+  "name": "MMT Review Prioritizer",
+  "description": "An NLP student project prototype analysing 10,000 MakeMyTrip 1-star app reviews to surface and prioritize complaint causes, with live keyword matching and Gemini review analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

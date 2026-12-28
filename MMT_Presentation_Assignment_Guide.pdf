@@ -1,0 +1,314 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+5 0 obj
+<< /Length 9674 >>
+stream
+0.059 0.161 0.259 rg 46.00 656.00 520.00 90.00 re f
+0.784 0.118 0.169 rg 46.00 656.00 520.00 4.00 re f
+BT 1.000 1.000 1.000 rg /F2 18.50 Tf 64.00 714.00 Td (MMT Review Prioritizer) Tj ET
+BT 0.850 0.900 0.950 rg /F1 9.80 Tf 64.00 694.00 Td (Tab-by-Tab Explainer & Professor Presentation Guide \(Assignment Brief #7\)) Tj ET
+BT 0.750 0.820 0.890 rg /F1 7.50 Tf 64.00 672.00 Td (Generative AI-Based Customer Complaint Intelligence, Service Recovery Optimization & Human-in-the-Loop Decision Agent) Tj ET
+BT 0.059 0.161 0.259 rg /F2 12.20 Tf 46.00 634.00 Td (1. What Each Tab Does) Tj ET
+0.784 0.118 0.169 RG 1.20 w 46.00 629.00 m 566.00 629.00 l S
+0.929 0.945 0.965 rg 0.800 0.840 0.880 RG 0.50 w 46.00 603.04 520.00 16.96 re B
+BT 0.090 0.150 0.240 rg /F2 7.00 Tf 50.00 609.90 Td (Tab) Tj ET
+BT 0.090 0.150 0.240 rg /F2 7.00 Tf 132.00 609.90 Td (Data Source) Tj ET
+BT 0.090 0.150 0.240 rg /F2 7.00 Tf 238.00 609.90 Td (What It Does) Tj ET
+BT 0.090 0.150 0.240 rg /F2 7.00 Tf 436.00 609.90 Td (Key Proof Points to Mention) Tj ET
+1.000 1.000 1.000 rg 0.870 0.890 0.920 RG 0.40 w 46.00 532.32 520.00 70.72 re B
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 50.00 594.00 Td (Tab 1: Dashboard) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 132.00 594.00 Td (category_summary.csv \(10,000) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 132.00 585.04 Td (reviews\) +) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 132.00 576.08 Td (sample_reviews_300.csv) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 132.00 567.12 Td (\(themes\)) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 594.00 Td (KPI cards, Problem Brief #7 alignment strip, clickable) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 585.04 Td (bar chart, severity-coloured bubble chart \(x=reviews,) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 576.08 Td (y=avg_thumbs_up, size=total_thumbs_up,) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 567.12 Td (colour=avg_severity; excludes Unspecified &) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 558.16 Td (Accidental\), sortable full summary table, and recurring) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 549.20 Td (root-cause themes from the 300-review sample.) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 594.00 Td (Exceeds the 400-1,200 brief minimum) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 585.04 Td (with 10,000 real reviews. 32.77%) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 576.08 Td (\(3,277\) are Unspecified; largest) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 567.12 Td (named category is Customer Support &) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 558.16 Td (AI Bots \(1,202 / 12.02%\). Hotels &) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 549.20 Td (Property Quality has the highest) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 540.24 Td (named avg severity \(33.1\).) Tj ET
+0.985 0.988 0.994 rg 0.870 0.890 0.920 RG 0.40 w 46.00 479.52 520.00 52.80 re B
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 50.00 523.28 Td (Tab 2: Review) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 50.00 514.32 Td (Explorer) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 132.00 523.28 Td (sample_reviews_300.csv) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 132.00 514.32 Td (\(300-review sample\)) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 523.28 Td (Searchable, sortable, paginated table with dropdown) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 514.32 Td (filters for category and app version \(38 versions incl.) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 505.36 Td (Unknown\). Click any row to read the full review,) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 496.40 Td (timestamp, and theme tags, or click 'Re-analyse in Tab) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 487.44 Td (3'.) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 523.28 Td (Clearly separated as a 300-review) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 514.32 Td (sample \(not the full 10,000-review) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 505.36 Td (totals\). Lets evaluators audit raw) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 496.40 Td (complaint text behind the aggregated) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 487.44 Td (dashboard numbers.) Tj ET
+1.000 1.000 1.000 rg 0.870 0.890 0.920 RG 0.40 w 46.00 408.80 520.00 70.72 re B
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 50.00 470.48 Td (Tab 3: Analyse Review) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 132.00 470.48 Td (category_keywords.json +) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 132.00 461.52 Td (action_roadmap.csv + Gemini) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 132.00 452.56 Td (API) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 470.48 Td (Two-step live analyser: Step 1 matches deterministic) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 461.52 Td (keywords and highlights matched words inline. Step 2) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 452.56 Td (calls Gemini only if zero hits or a tie occurs. Gemini) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 443.60 Td (also estimates sentiment \(-1 to +1\), complaint severity) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 434.64 Td (\(0-100 + High/Medium/Low\), probable root cause,) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 425.68 Td (extracted issues, owner team, immediate recovery) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 416.72 Td (action, and a copyable draft reply.) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 470.48 Td (Explicitly discloses whether Keyword) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 461.52 Td (matching or Gemini assigned the) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 452.56 Td (category. Never invents fallback) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 443.60 Td (scores if the API fails. Transparent) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 434.64 Td (prototype disclaimer in footer.) Tj ET
+0.985 0.988 0.994 rg 0.870 0.890 0.920 RG 0.40 w 46.00 338.08 520.00 70.72 re B
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 50.00 399.76 Td (Tab 4: Decision Agent) Tj ET
+BT 0.160 0.210 0.290 rg /F2 7.00 Tf 50.00 390.80 Td (\(SWOT\)) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 132.00 399.76 Td (category_summary.csv +) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 132.00 390.80 Td (action_roadmap.csv + Gemini) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 132.00 381.84 Td (API) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 399.76 Td (Compares any 2-5 roadmap options \(presets for P0, P1,) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 390.80 Td (or all 5\). Produces a data-driven recommendation citing) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 381.84 Td (exact CSV metrics, trade-offs/data limits, and a full) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 372.88 Td (Strengths/Weaknesses/Opportunities/Threats \(SWOT\)) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 363.92 Td (matrix for every option. Includes mandatory human) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 354.96 Td (Accept/Reject with written argument \(>=20 chars\) and a) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 346.00 Td (CSV-exportable Human Decision Log.) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 399.76 Td (Highest grading weight in the) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 390.80 Td (academic rubric. Demonstrates) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 381.84 Td (responsible AI: transparent) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 372.88 Td (reasoning, complete SWOT per option,) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 363.92 Td (explicit human oversight, and) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 354.96 Td (documented override/acceptance) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 346.00 Td (arguments.) Tj ET
+1.000 1.000 1.000 rg 0.870 0.890 0.920 RG 0.40 w 46.00 303.20 520.00 34.88 re B
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 50.00 329.04 Td (Tab 5: Action Roadmap) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 132.00 329.04 Td (action_roadmap.csv \(5) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 132.00 320.08 Td (initiatives\)) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 329.04 Td (Managerial action table strictly ordered P0, P1, P2) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 320.08 Td (with priority filters \(All, P0, P1, P2\), target owner,) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 238.00 311.12 Td (effort, impact, baseline metric, and 90-day target KPI.) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 329.04 Td (Translates complaint intelligence) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 320.08 Td (into owned, measurable 90-day) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.00 Tf 436.00 311.12 Td (targets \(2 P0, 2 P1, 1 P2\).) Tj ET
+0.953 0.965 0.980 rg 0.800 0.840 0.900 RG 0.60 w 46.00 239.20 520.00 60.00 re B
+BT 0.059 0.161 0.259 rg /F2 8.80 Tf 58.00 287.20 Td (Important Academic Honesty Note \(Always State This Clearly\)) Tj ET
+BT 0.180 0.230 0.310 rg /F1 8.50 Tf 58.00 274.20 Td (The live prototype uses keyword matching plus Gemini -- not the offline Python TF-IDF, KNN, and VADER pipeline -- and) Tj ET
+BT 0.180 0.230 0.310 rg /F1 8.50 Tf 58.00 262.20 Td (its live accuracy is not human-validated. Mentioning this proactively \(along with the 32.77% Unspecified share and KNN-) Tj ET
+BT 0.180 0.230 0.310 rg /F1 8.50 Tf 58.00 250.20 Td (imputed counts from category_summary.csv\) shows strong analytical rigor.) Tj ET
+0.84 0.87 0.90 RG 0.5 w 46.00 30 m 566.00 30 l S
+BT 0.40 0.46 0.54 rg /F1 7.2 Tf 46.00 19 Td (MMT Review Prioritizer -- Assignment & Presentation Guide \(Prototype uses keywords + Gemini, not TF-IDF/KNN/VADER\).) Tj ET
+BT 0.40 0.46 0.54 rg /F3 7.2 Tf 518.00 19 Td (Page 1 of 3) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 8686 >>
+stream
+BT 0.059 0.161 0.259 rg /F2 12.20 Tf 46.00 740.00 Td (2. Exact 13-Slide Assignment Deck Outline) Tj ET
+0.784 0.118 0.169 RG 1.20 w 46.00 735.00 m 566.00 735.00 l S
+BT 0.200 0.250 0.330 rg /F1 8.80 Tf 46.00 722.00 Td (Your rubric requires 10 content slides PLUS 3 required slides \(Title, Student Contributions, Thank You\) = 13 slides) Tj ET
+BT 0.200 0.250 0.330 rg /F1 8.80 Tf 46.00 709.60 Td (total. Because the grading weight is much higher on demonstrating the live Decision Agent than reading slides, keep) Tj ET
+BT 0.200 0.250 0.330 rg /F1 8.80 Tf 46.00 697.20 Td (slides concise and switch to the live app during Slide 8-9.) Tj ET
+0.929 0.945 0.965 rg 0.800 0.840 0.880 RG 0.50 w 46.00 668.86 520.00 16.94 re B
+BT 0.090 0.150 0.240 rg /F2 7.30 Tf 50.00 675.81 Td (Slide) Tj ET
+BT 0.090 0.150 0.240 rg /F2 7.30 Tf 132.00 675.81 Td (Title) Tj ET
+BT 0.090 0.150 0.240 rg /F2 7.30 Tf 278.00 675.81 Td (What to Show / Say) Tj ET
+1.000 1.000 1.000 rg 0.870 0.890 0.920 RG 0.40 w 46.00 642.57 520.00 26.29 re B
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 50.00 659.80 Td (Slide 1 \(Req.\)) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 132.00 659.80 Td (Title Slide) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 659.80 Td (Project title \('MMT Review Prioritizer'\), Problem Brief #7 name, course/group) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 650.46 Td (details, presenter names, and date.) Tj ET
+0.985 0.988 0.994 rg 0.870 0.890 0.920 RG 0.40 w 46.00 616.28 520.00 26.29 re B
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 50.00 633.51 Td (Slide 2 \(Content 1\)) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 132.00 633.51 Td (Problem & Business Context) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 633.51 Td (Why 1-star MakeMyTrip reviews matter: delayed responses, recurring failures,) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 624.17 Td (inconsistent resolutions, and need for faster service recovery.) Tj ET
+1.000 1.000 1.000 rg 0.870 0.890 0.920 RG 0.40 w 46.00 580.65 520.00 35.63 re B
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 50.00 607.22 Td (Slide 3 \(Content 2\)) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 132.00 607.22 Td (Dataset Overview & Scope) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 607.22 Td (10,000 aggregated reviews \(category_summary.csv\) + 300-review qualitative) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 597.88 Td (sample + keyword lexicon + 5-item action roadmap. Note data caveats \(32.77%) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 588.54 Td (Unspecified, unvalidated prototype\).) Tj ET
+0.985 0.988 0.994 rg 0.870 0.890 0.920 RG 0.40 w 46.00 545.02 520.00 35.63 re B
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 50.00 571.59 Td (Slide 4 \(Content 3\)) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 132.00 571.59 Td (Methodology & Hybrid Architecture) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 571.59 Td (Offline summary \(cosine core + KNN imputed\) vs live prototype \(Step 1) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 562.25 Td (deterministic keywords -> Step 2 Gemini fallback + recovery\). Include diagram) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 552.90 Td (of data -> Express server -> React UI.) Tj ET
+1.000 1.000 1.000 rg 0.870 0.890 0.920 RG 0.40 w 46.00 509.38 520.00 35.63 re B
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 50.00 535.96 Td (Slide 5 \(Content 4\)) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 132.00 535.96 Td (Complaint Volume & Severity Insights) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 535.96 Td (Screenshot of Tab 1 Bar Chart & Bubble Chart. Highlight Customer Support & AI) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 526.62 Td (Bots \(1,202 / 12.02%\), Refunds \(1,049 / 10.49%\), and highest severity \(Hotels &) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 517.27 Td (Property Quality: 33.1\).) Tj ET
+0.985 0.988 0.994 rg 0.870 0.890 0.920 RG 0.40 w 46.00 483.10 520.00 26.29 re B
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 50.00 500.33 Td (Slide 6 \(Content 5\)) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 132.00 500.33 Td (Recurring Root-Cause Themes) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 500.33 Td (Screenshot of Tab 1 'Recurring root-cause themes' \(from 300-review sample\) + 2) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 490.98 Td (real complaint quotes from Tab 2 Review Explorer.) Tj ET
+1.000 1.000 1.000 rg 0.870 0.890 0.920 RG 0.40 w 46.00 447.46 520.00 35.63 re B
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 50.00 474.04 Td (Slide 7 \(Content 6\)) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 132.00 474.04 Td (Live Complaint Intelligence & Recovery) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 474.04 Td (Screenshot of Tab 3 showing highlighted keywords, 'Decision made by: Keyword) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 464.70 Td (matching / Gemini', sentiment \(-1 to +1\), severity score, root cause, recovery) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 455.35 Td (action, and draft reply.) Tj ET
+0.985 0.988 0.994 rg 0.870 0.890 0.920 RG 0.40 w 46.00 411.83 520.00 35.63 re B
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 50.00 438.41 Td (Slide 8 \(Content 7\)) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 132.00 438.41 Td (Decision Agent Design & Grounding) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 438.41 Td (Explain how Tab 4 evaluates 2-5 roadmap options strictly using) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 429.06 Td (category_summary.csv & action_roadmap.csv to generate a data-backed choice plus) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 419.72 Td (full SWOT per option.) Tj ET
+1.000 1.000 1.000 rg 0.870 0.890 0.920 RG 0.40 w 46.00 376.20 520.00 35.63 re B
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 50.00 402.78 Td (Slide 9 \(Content 8\)) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 132.00 402.78 Td (LIVE DEMO: Decision Agent + SWOT) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 402.78 Td (PAUSE SLIDES AND SWITCH TO APP: Run 'Compare P0 initiatives', show the AI) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 393.43 Td (recommendation & full SWOT matrix, then demonstrate human Accept or Reject with) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 384.09 Td (a written argument and CSV log export.) Tj ET
+0.985 0.988 0.994 rg 0.870 0.890 0.920 RG 0.40 w 46.00 340.57 520.00 35.63 re B
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 50.00 367.14 Td (Slide 10 \(Content 9\)) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 132.00 367.14 Td (Human-in-the-Loop Governance) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 367.14 Td (Screenshot of the Human Decision Log showing why human oversight matters) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 357.80 Td (\(trade-offs, budget/engineering constraints, ethical accountability, audit) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 348.46 Td (trail\).) Tj ET
+1.000 1.000 1.000 rg 0.870 0.890 0.920 RG 0.40 w 46.00 304.94 520.00 35.63 re B
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 50.00 331.51 Td (Slide 11 \(Content) Tj ET
+BT 0.160 0.210 0.290 rg /F2 7.30 Tf 50.00 322.17 Td (10\)) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 132.00 331.51 Td (Prioritised Action Roadmap & 90d KPIs) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 331.51 Td (Tab 5 table ordered P0 -> P1 -> P2 \(Support/Myra escape hatch, Refund ARN) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 322.17 Td (tracker, Hotel audit, Trip Guarantee RAC disclaimer, Mobile release QA\) and) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 312.82 Td (expected 90-day outcomes.) Tj ET
+0.985 0.988 0.994 rg 0.870 0.890 0.920 RG 0.40 w 46.00 269.30 520.00 35.63 re B
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 50.00 295.88 Td (Slide 12 \(Req.\)) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 132.00 295.88 Td (Student Contributions) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 295.88 Td (Clear table listing every group member's name and exact contribution \(dataset) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 286.54 Td (prep, keyword rules, backend/Gemini integration, UI/charts, SWOT validation,) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 277.19 Td (slides, presentation\).) Tj ET
+1.000 1.000 1.000 rg 0.870 0.890 0.920 RG 0.40 w 46.00 252.36 520.00 16.94 re B
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 50.00 260.25 Td (Slide 13 \(Req.\)) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 132.00 260.25 Td (Thank You & Q&A) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.30 Tf 278.00 260.25 Td (Closing slide with team contacts and prototype disclaimer.) Tj ET
+0.84 0.87 0.90 RG 0.5 w 46.00 30 m 566.00 30 l S
+BT 0.40 0.46 0.54 rg /F1 7.2 Tf 46.00 19 Td (MMT Review Prioritizer -- Assignment & Presentation Guide \(Prototype uses keywords + Gemini, not TF-IDF/KNN/VADER\).) Tj ET
+BT 0.40 0.46 0.54 rg /F3 7.2 Tf 518.00 19 Td (Page 2 of 3) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 8517 >>
+stream
+BT 0.059 0.161 0.259 rg /F2 12.20 Tf 46.00 740.00 Td (3. Step-by-Step Live Demo Script \(~6 Minutes\)) Tj ET
+0.784 0.118 0.169 RG 1.20 w 46.00 735.00 m 566.00 735.00 l S
+BT 0.200 0.250 0.330 rg /F1 8.80 Tf 46.00 722.00 Td (Rehearse this exact click path right before presenting so you move smoothly without hunting for buttons:) Tj ET
+BT 0.200 0.250 0.330 rg /F1 8.60 Tf 52.00 706.60 Td (- Minute 0:00-1:00 | Tab 1 \(Dashboard\): Open Dashboard. Point to the 3 KPI cards \(10,000 reviews, 32.77% Unspecified,) Tj ET
+BT 0.200 0.250 0.330 rg /F1 8.60 Tf 52.00 694.60 Td (  Customer Support & AI Bots at 1,202\). Hover a bubble in the bubble chart \(e.g., Hotels & Property Quality, severity) Tj ET
+BT 0.200 0.250 0.330 rg /F1 8.60 Tf 52.00 682.60 Td (  33.1\) to prove high-severity complaints get disproportionate upvotes \(3.90 avg\). Click a bar to jump straight to Tab) Tj ET
+BT 0.200 0.250 0.330 rg /F1 8.60 Tf 52.00 670.60 Td (  2.) Tj ET
+BT 0.200 0.250 0.330 rg /F1 8.60 Tf 52.00 656.60 Td (- Minute 1:00-1:45 | Tab 2 \(Review Explorer\): Emphasize that this is clearly labelled as a 300-review sample. Filter by) Tj ET
+BT 0.200 0.250 0.330 rg /F1 8.60 Tf 52.00 644.60 Td (  an app version or search a word like 'refund'. Expand one row and click 'Re-analyse in Tab 3'.) Tj ET
+BT 0.200 0.250 0.330 rg /F1 8.60 Tf 52.00 630.60 Td (- Minute 1:45-2:45 | Tab 3 \(Analyse Review\): Click 'AI bot & IVR' sample -> Analyse Review. Point out yellow highlighted) Tj ET
+BT 0.200 0.250 0.330 rg /F1 8.60 Tf 52.00 618.60 Td (  keywords \('Keyword matching' won Step 1\), Gemini's sentiment \(-1 to +1\), severity tier \(0-100\), root cause, owner) Tj ET
+BT 0.200 0.250 0.330 rg /F1 8.60 Tf 52.00 606.60 Td (  team, immediate recovery action, and copyable draft reply. Next, click 'Vague complaint' to prove Step 2 falls back to) Tj ET
+BT 0.200 0.250 0.330 rg /F1 8.60 Tf 52.00 594.60 Td (  Gemini and assigns 'Unspecified'.) Tj ET
+BT 0.200 0.250 0.330 rg /F1 8.60 Tf 52.00 580.60 Td (- Minute 2:45-5:15 | Tab 4 \(Decision Agent -- MOST IMPORTANT\): Click 'Compare P0 initiatives' preset -> optionally type) Tj ET
+BT 0.200 0.250 0.330 rg /F1 8.60 Tf 52.00 568.60 Td (  a realistic constraint \(e.g., 'Engineering only has capacity to launch one P0 in the next 4 weeks'\) -> click 'Run) Tj ET
+BT 0.200 0.250 0.330 rg /F1 8.60 Tf 52.00 556.60 Td (  Decision Agent'. Walk through: \(a\) Recommended option & exact dataset numbers cited, \(b\) full SWOT matrix for BOTH P0) Tj ET
+BT 0.200 0.250 0.330 rg /F1 8.60 Tf 52.00 544.60 Td (  options, \(c\) trade-offs/data limits. Then demonstrate HUMAN JUDGMENT: click 'Reject AI Recommendation' \(or 'Accept AI) Tj ET
+BT 0.200 0.250 0.330 rg /F1 8.60 Tf 52.00 532.60 Td (  Recommendation'\), pick an alternative if rejecting, type a thoughtful >=20-character argument rooted in operational) Tj ET
+BT 0.200 0.250 0.330 rg /F1 8.60 Tf 52.00 520.60 Td (  trade-offs, click 'Save Human Decision', and show the entry saved in the Human Decision Log \(mention Export CSV\).) Tj ET
+BT 0.200 0.250 0.330 rg /F1 8.60 Tf 52.00 506.60 Td (- Minute 5:15-6:00 | Tab 5 \(Action Roadmap\): Filter P0 -> P1 -> P2 to close the loop from raw complaints -> NLP) Tj ET
+BT 0.200 0.250 0.330 rg /F1 8.60 Tf 52.00 494.60 Td (  categorization -> SWOT decision agent -> human approval -> owned 90-day KPI roadmap.) Tj ET
+BT 0.059 0.161 0.259 rg /F2 12.20 Tf 46.00 474.60 Td (4. Likely Professor Questions & Strong Answers) Tj ET
+0.784 0.118 0.169 RG 1.20 w 46.00 469.60 m 566.00 469.60 l S
+0.929 0.945 0.965 rg 0.800 0.840 0.880 RG 0.50 w 46.00 442.07 520.00 18.53 re B
+BT 0.090 0.150 0.240 rg /F2 7.60 Tf 50.00 449.92 Td (Likely Question) Tj ET
+BT 0.090 0.150 0.240 rg /F2 7.60 Tf 226.00 449.92 Td (Clear, Defensible Answer) Tj ET
+1.000 1.000 1.000 rg 0.870 0.890 0.920 RG 0.40 w 46.00 394.36 520.00 47.71 re B
+BT 0.160 0.210 0.290 rg /F1 7.60 Tf 50.00 432.20 Td (Why is 32.77% of your dataset 'Unspecified'?) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.60 Tf 226.00 432.20 Td (Many 1-star app reviews contain only generic venting \(e.g., 'worst app', 'bad service'\)) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.60 Tf 226.00 422.47 Td (with zero concrete failure details. Rather than forcing them into inaccurate categories,) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.60 Tf 226.00 412.74 Td (the pipeline separates them honestly so managerial priorities stay grounded in actionable) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.60 Tf 226.00 403.02 Td (complaints.) Tj ET
+0.985 0.988 0.994 rg 0.870 0.890 0.920 RG 0.40 w 46.00 346.65 520.00 47.71 re B
+BT 0.160 0.210 0.290 rg /F1 7.60 Tf 50.00 384.49 Td (Why accept OR reject the AI's recommendation?) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.60 Tf 226.00 384.49 Td (The AI evaluates metrics inside the CSVs \(volume, severity, effort, impact\), but cannot) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.60 Tf 226.00 374.76 Td (see private internal constraints like team staffing, regulatory deadlines, supplier) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.60 Tf 226.00 365.03 Td (contracts, or peak holiday freeze windows. Requiring a written argument forces evidence-) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.60 Tf 226.00 355.30 Td (based human accountability.) Tj ET
+1.000 1.000 1.000 rg 0.870 0.890 0.920 RG 0.40 w 46.00 308.66 520.00 37.98 re B
+BT 0.160 0.210 0.290 rg /F1 7.60 Tf 50.00 336.78 Td (How do you prevent the AI from hallucinating) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.60 Tf 50.00 327.05 Td (numbers?) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.60 Tf 226.00 336.78 Td (The server injects the exact category_summary.csv and action_roadmap.csv rows into every) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.60 Tf 226.00 327.05 Td (Decision Agent prompt with explicit grounding rules, constrains option IDs via a strict) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.60 Tf 226.00 317.32 Td (JSON schema enum, and merges exact CSV baseline/KPI fields on the server.) Tj ET
+0.985 0.988 0.994 rg 0.870 0.890 0.920 RG 0.40 w 46.00 270.68 520.00 37.98 re B
+BT 0.160 0.210 0.290 rg /F1 7.60 Tf 50.00 298.79 Td (How does the live prototype differ from the) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.60 Tf 50.00 289.06 Td (offline NLP pipeline?) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.60 Tf 226.00 298.79 Td (The prototype runs deterministic keyword matching \(Step 1\) plus Gemini \(Step 2 fallback,) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.60 Tf 226.00 289.06 Td (sentiment, severity, recovery\), not the Python TF-IDF, KNN, and VADER pipeline. Live) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.60 Tf 226.00 279.34 Td (accuracy is not human-validated, which is disclosed in the footer of every tab.) Tj ET
+1.000 1.000 1.000 rg 0.870 0.890 0.920 RG 0.40 w 46.00 232.70 520.00 37.98 re B
+BT 0.160 0.210 0.290 rg /F1 7.60 Tf 50.00 260.81 Td (What if the API key fails or hits a rate) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.60 Tf 50.00 251.08 Td (limit during the demo?) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.60 Tf 226.00 260.81 Td (The app displays the real error honestly without fabricating fake scores or decisions. As) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.60 Tf 226.00 251.08 Td (a demo backup, save 1-2 screenshots of a completed SWOT analysis and export your Human) Tj ET
+BT 0.160 0.210 0.290 rg /F1 7.60 Tf 226.00 241.35 Td (Decision Log CSV beforehand.) Tj ET
+BT 0.059 0.161 0.259 rg /F2 12.20 Tf 46.00 216.70 Td (5. Pre-Presentation Checklist) Tj ET
+0.784 0.118 0.169 RG 1.20 w 46.00 211.70 m 566.00 211.70 l S
+BT 0.200 0.250 0.330 rg /F1 8.60 Tf 52.00 198.70 Td (- Before class: Confirm GEMINI_API_KEY is set in .env \(if running locally\) and test Tab 3 + Tab 4 once 15 minutes before) Tj ET
+BT 0.200 0.250 0.330 rg /F1 8.60 Tf 52.00 186.70 Td (  presenting.) Tj ET
+BT 0.200 0.250 0.330 rg /F1 8.60 Tf 52.00 172.70 Td (- Backup evidence: Export at least one completed Human Decision Log CSV and keep clean screenshots of Tab 1 charts and) Tj ET
+BT 0.200 0.250 0.330 rg /F1 8.60 Tf 52.00 160.70 Td (  Tab 4 SWOT matrix in your slide deck.) Tj ET
+BT 0.200 0.250 0.330 rg /F1 8.60 Tf 52.00 146.70 Td (- Team slide: Verify Slide 12 clearly names every student and their exact contribution before submitting.) Tj ET
+BT 0.200 0.250 0.330 rg /F1 8.60 Tf 52.00 132.70 Td (- Prototype disclosure: Ensure your oral presentation states the disclaimer matching the app footer.) Tj ET
+0.84 0.87 0.90 RG 0.5 w 46.00 30 m 566.00 30 l S
+BT 0.40 0.46 0.54 rg /F1 7.2 Tf 46.00 19 Td (MMT Review Prioritizer -- Assignment & Presentation Guide \(Prototype uses keywords + Gemini, not TF-IDF/KNN/VADER\).) Tj ET
+BT 0.40 0.46 0.54 rg /F3 7.2 Tf 518.00 19 Td (Page 3 of 3) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000112 00000 n 
+0000000214 00000 n 
+0000000309 00000 n 
+0000000379 00000 n 
+0000010105 00000 n 
+0000010251 00000 n 
+0000018989 00000 n 
+0000019135 00000 n 
+0000027704 00000 n 
+0000027851 00000 n 
+trailer
+<< /Size 12 /Root 11 0 R >>
+startxref
+27901
+%%EOF
